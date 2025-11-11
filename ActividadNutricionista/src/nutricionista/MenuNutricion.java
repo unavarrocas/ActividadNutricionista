@@ -8,6 +8,8 @@ public class MenuNutricion {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		
+		//Comentario de prueba
+		
 		int cont = 0;
 		int opcionMenu = -1;
 		String linea;
